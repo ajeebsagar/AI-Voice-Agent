@@ -1,0 +1,34 @@
+# Core
+python-dotenv
+numpy
+
+# LiveKit
+livekit
+livekit-agents==0.12.20
+livekit-plugins-silero==0.5.3
+
+# STT - faster-whisper (local, open source)
+faster-whisper
+
+# LLM - Ollama (local, open source)
+ollama
+
+# TTS - Coqui TTS VITS (fast, local, open source) — used by agent.py
+TTS==0.22.0
+
+# TTS - pyttsx3 (instant system TTS) — used by app.py
+pyttsx3
+
+# TTS - edge-tts (natural neural voice) — used by web_app.py
+edge-tts
+
+# Web interface (web_app.py)
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Real-time voice agent (app.py)
+webrtcvad
+sounddevice
+
+# conda activate D:\All_project\ai-agent\env
